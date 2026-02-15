@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="color1">  #ACFD50FF</color>
+    <color name="color2">  #FFACF000</color>
+    <color name="color3">  #FF00FFDD</color>
+    <color name="colorHead">  #FF5722</color>
+    <color name="colorBluetoothDisconnected">#8BC34A</color>
+    <color name="colorBluetoothConnected">#FF5722</color>
+    <color name="colorBluetoothSendingStarted">#E91E63</color>
+    <color name="colorBluetoothSendingStopped">#4CAF50</color>
+
+
+    <color name="asd">#FFFF0000</color>
+
+
+
+</resources>

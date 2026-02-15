@@ -15,6 +15,7 @@
 /android_sources/local.properties
 
 /android_sources/build.gradle
+/android_sources/app/build.gradle
 /android_sources/gradle.properties
 /android_sources/gradlew
 /android_sources/gradlew.bat
